@@ -1,0 +1,1 @@
+# company observes that the number of customer entering the store follows a poisson distribution with an average of 10 customers per hour. what is the probability that exactly 15 customers will enter the store in the next hour?

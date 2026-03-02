@@ -1,0 +1,12 @@
+import numpy as np
+
+x = np.array([[25, 2],[5, 26],[3, 7]])
+#qn1(a)
+
+print(x.shape)
+
+#qn1(a)
+
+print(x.T)
+
+#generate a new 

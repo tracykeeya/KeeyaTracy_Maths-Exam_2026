@@ -1,0 +1,18 @@
+import numpy as np
+
+x = np.array([[25, 2],[5, 26],[3, 7]])
+#qn1(a)
+
+print(x.shape)
+
+#qn1(a)
+
+print(x.T)
+
+#qn1(b)
+x = np.array([[25, 2],[5, 26],[3, 7]])
+
+print(x*3)
+
+
+#qn1(c)generate a new matrix A =
