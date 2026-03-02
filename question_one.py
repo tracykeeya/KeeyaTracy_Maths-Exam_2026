@@ -29,7 +29,6 @@ print(matr)
 
 
 #qn1(d)
-inverse = np.linalg.inv(matr)
-print(inverse)
+
 
 
