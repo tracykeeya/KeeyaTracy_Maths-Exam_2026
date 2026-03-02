@@ -24,8 +24,8 @@ print(A)
 
 #Transposing A
 A_transpose = A.T
-matr = np.dot(x, A_transpose)
-print(matr)
+matrix = np.dot(x, A_transpose)
+print(matrix)
 
 
 #qn1(d)
